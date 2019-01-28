@@ -20,3 +20,4 @@ Most likely people will not want to use it without these features.
 
 ## Medium importance
 * Preferences: Highlighting color, text size, shrink underlining
+* Under function
