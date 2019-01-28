@@ -16,6 +16,7 @@ Most likely people will not want to use it without these features.
 * Database sync
 * Database version control
 * In interface to share speeches with other databases
+* User account system
 
 ## Medium importance
 * Preferences: Highlighting color, text size, shrink underlining
