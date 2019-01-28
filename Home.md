@@ -4,7 +4,7 @@
 These are features that need to be completed before the software is usable.
 * Interface to read speeches
 * Drag and drop reordering of blocks
-* GUI to create new directories
+* ~~GUI to create new directories~~
 * GUI to modify/view card tags
 * Interface to modify block contents (IE select overlays/tags and write analytics)
 * Interface to create speeches
