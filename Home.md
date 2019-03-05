@@ -8,8 +8,7 @@ These are features that need to be completed before the software is usable.
 * GUI to modify/view card tags
 * Interface to modify block contents (IE select overlays/tags and write analytics)
 * Interface to create speeches
-* Deletion of cards/blocks
-* Deletion of speeches
+* Remove underlining/highlighting
 
 ## High importance
 Most likely people will not want to use it without these features.
@@ -17,6 +16,8 @@ Most likely people will not want to use it without these features.
 * Database version control
 * In interface to share speeches with other databases
 * User account system
+* Deletion of cards/blocks
+* Deletion of speeches
 
 ## Medium importance
 * Preferences: Highlighting color, text size, shrink underlining
